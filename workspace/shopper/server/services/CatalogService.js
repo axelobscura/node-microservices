@@ -1,7 +1,7 @@
 /** @module CatalogService */
 
 // Import the Item model from mongoose
-const ItemModel = require("../models/Item");
+const ItemModel = require("../../../microservices/catalog-service/models/Item");
 
 /**
  * Service class for interacting with the Item catalog
